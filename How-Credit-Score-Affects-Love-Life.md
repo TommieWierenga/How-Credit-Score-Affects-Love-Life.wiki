@@ -7,7 +7,9 @@ Life in the modern world without using financial services is simply unrealistic 
 Debt impacts your family life in many ways:
 
 • Burden of debt will affect your contribution to household expenses or even your entertainment and holidays
+
 • It can prevent you from buying a home of your choice. Your own home indicates a financial stability and commitment.
+
 • Having kids is a milestone that cements many relationships, but severe debt problems can put a break on this next step and results in marriage breakups.
 
 To make your credit score more appealing and getting out of debt should be your priority for a carefree and happy life. 
